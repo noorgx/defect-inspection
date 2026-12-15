@@ -1,0 +1,6 @@
+data/
+.venv/
+__pycache__/
+*.ckpt
+lightning_logs/
+.pytest_cache/
