@@ -30,6 +30,14 @@ images do not cover them: the curve says to collect the full set there, and 5 to
 | Active learning (3 seeds) | uncertainty sampling vs random: 0.76 vs 0.73 IoU at 16 labels, equal (0.77) at 24. A modest mid-curve gain, reported as measured |
 | Review loop | image pushed to Label Studio, brush mask annotated through the API, exported and decoded back to the exact mask (CI) |
 
+## Screenshots
+Inspection station on the exported ONNX model (PatchCore, bottle, k = 10) and Label Studio, both from `compose.yaml`.
+
+| | |
+|---|---|
+| ![Pass](docs/screenshots/01-good-part-pass.png) **Good bottle:** PASS, anomaly score 0.225, no defect area | ![Review](docs/screenshots/02-contamination-review.png) **Contaminated bottle:** REVIEW, score 0.592, defect outlined, sent to the review queue |
+| ![Queue](docs/screenshots/03-label-studio-queue.png) **Label Studio queue:** the part arrives with the model's score | ![Brush](docs/screenshots/04-label-studio-brush.png) **Reviewer paints the mask**; exported masks feed the next training round |
+
 ## How it works
 
 ```
