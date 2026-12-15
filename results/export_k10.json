@@ -1,0 +1,15 @@
+{
+ "model": "patchcore bottle (k=10)",
+ "onnx": "data/export-k10/weights/onnx/model.onnx",
+ "files_mb": 162.6,
+ "onnx_mb": 0.3,
+ "input": [
+  1,
+  3,
+  256,
+  256
+ ],
+ "cpu_ms_p50": 598.4,
+ "cpu_ms_p95": 759.7,
+ "image_AUROC": 1.0
+}

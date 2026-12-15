@@ -1,0 +1,56 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        backend: [tensorflow, torch]
+    env:
+      KERAS_BACKEND: ${{ matrix.backend }}
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Keras 3 on the ${{ matrix.backend }} backend (CPU)
+        run: |
+          pip install "keras==3.16.0" "numpy<3" opencv-python-headless pytest
+          if [ "${{ matrix.backend }}" = tensorflow ]; then pip install "tensorflow-cpu==2.20.0"; else pip install torch --index-url https://download.pytorch.org/whl/cpu; fi
+      - run: pytest -q tests/test_core.py
+
+  pipeline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env: {PYTHONPATH: src, KERAS_BACKEND: torch}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu && pip install "anomalib[core]==2.9.1" "keras==3.16.0" opencv-python-headless pytest
+      - name: Anomalib PatchCore end to end on generated parts (CPU)
+        run: pytest -q tests/test_pipeline_smoke.py
+
+  review-loop:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Label Studio + serving image
+        run: |
+          mkdir -p data/export-k10/weights/onnx && touch data/export-k10/weights/onnx/model.onnx
+          docker compose up -d --build label-studio
+          bash scripts/setup_labelstudio.sh
+      - name: Push an image, annotate a brush mask through the API, pull it back as the same mask
+        run: >
+          docker compose run --rm --no-deps -v "$PWD/tests:/srv/tests:ro" -e LABEL_STUDIO_URL=http://label-studio:8080
+          -e LABEL_STUDIO_TOKEN=local-only-ls-token-0123456789 --entrypoint python app -m pytest -q tests/test_labelstudio.py
