@@ -1,0 +1,16 @@
+{
+ "model": "patchcore bottle (all normals)",
+ "onnx": "data/export/weights/onnx/model.onnx",
+ "onnx_mb": 0.3,
+ "input": [
+  1,
+  3,
+  256,
+  256
+ ],
+ "cpu_ms_p50": 899.5,
+ "cpu_ms_p95": 1250.3,
+ "image_AUROC": 1.0,
+ "files_mb": 231.2,
+ "cpu_threads": "default"
+}

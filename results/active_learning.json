@@ -1,0 +1,326 @@
+[
+ {
+  "strategy": "random",
+  "round": 0,
+  "labels": 4,
+  "mean_iou": 0.5865,
+  "seed": 0,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "random",
+  "round": 1,
+  "labels": 8,
+  "mean_iou": 0.6221,
+  "seed": 0,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "random",
+  "round": 2,
+  "labels": 12,
+  "mean_iou": 0.6635,
+  "seed": 0,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "random",
+  "round": 3,
+  "labels": 16,
+  "mean_iou": 0.7236,
+  "seed": 0,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "random",
+  "round": 4,
+  "labels": 20,
+  "mean_iou": 0.7315,
+  "seed": 0,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "random",
+  "round": 5,
+  "labels": 24,
+  "mean_iou": 0.7674,
+  "seed": 0,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "uncertainty",
+  "round": 0,
+  "labels": 4,
+  "mean_iou": 0.5883,
+  "seed": 0,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "uncertainty",
+  "round": 1,
+  "labels": 8,
+  "mean_iou": 0.6107,
+  "seed": 0,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "uncertainty",
+  "round": 2,
+  "labels": 12,
+  "mean_iou": 0.673,
+  "seed": 0,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "uncertainty",
+  "round": 3,
+  "labels": 16,
+  "mean_iou": 0.7503,
+  "seed": 0,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "uncertainty",
+  "round": 4,
+  "labels": 20,
+  "mean_iou": 0.741,
+  "seed": 0,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "uncertainty",
+  "round": 5,
+  "labels": 24,
+  "mean_iou": 0.7459,
+  "seed": 0,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "random",
+  "round": 0,
+  "labels": 4,
+  "mean_iou": 0.5039,
+  "seed": 1,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "random",
+  "round": 1,
+  "labels": 8,
+  "mean_iou": 0.6049,
+  "seed": 1,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "random",
+  "round": 2,
+  "labels": 12,
+  "mean_iou": 0.7001,
+  "seed": 1,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "random",
+  "round": 3,
+  "labels": 16,
+  "mean_iou": 0.749,
+  "seed": 1,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "random",
+  "round": 4,
+  "labels": 20,
+  "mean_iou": 0.7737,
+  "seed": 1,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "random",
+  "round": 5,
+  "labels": 24,
+  "mean_iou": 0.788,
+  "seed": 1,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "uncertainty",
+  "round": 0,
+  "labels": 4,
+  "mean_iou": 0.4805,
+  "seed": 1,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "uncertainty",
+  "round": 1,
+  "labels": 8,
+  "mean_iou": 0.6987,
+  "seed": 1,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "uncertainty",
+  "round": 2,
+  "labels": 12,
+  "mean_iou": 0.7006,
+  "seed": 1,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "uncertainty",
+  "round": 3,
+  "labels": 16,
+  "mean_iou": 0.773,
+  "seed": 1,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "uncertainty",
+  "round": 4,
+  "labels": 20,
+  "mean_iou": 0.7853,
+  "seed": 1,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "uncertainty",
+  "round": 5,
+  "labels": 24,
+  "mean_iou": 0.78,
+  "seed": 1,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "random",
+  "round": 0,
+  "labels": 4,
+  "mean_iou": 0.2926,
+  "seed": 2,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "random",
+  "round": 1,
+  "labels": 8,
+  "mean_iou": 0.6414,
+  "seed": 2,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "random",
+  "round": 2,
+  "labels": 12,
+  "mean_iou": 0.6921,
+  "seed": 2,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "random",
+  "round": 3,
+  "labels": 16,
+  "mean_iou": 0.7269,
+  "seed": 2,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "random",
+  "round": 4,
+  "labels": 20,
+  "mean_iou": 0.7418,
+  "seed": 2,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "random",
+  "round": 5,
+  "labels": 24,
+  "mean_iou": 0.756,
+  "seed": 2,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "uncertainty",
+  "round": 0,
+  "labels": 4,
+  "mean_iou": 0.2619,
+  "seed": 2,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "uncertainty",
+  "round": 1,
+  "labels": 8,
+  "mean_iou": 0.6134,
+  "seed": 2,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "uncertainty",
+  "round": 2,
+  "labels": 12,
+  "mean_iou": 0.6952,
+  "seed": 2,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "uncertainty",
+  "round": 3,
+  "labels": 16,
+  "mean_iou": 0.7515,
+  "seed": 2,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "uncertainty",
+  "round": 4,
+  "labels": 20,
+  "mean_iou": 0.7753,
+  "seed": 2,
+  "pool": 54,
+  "test": 39
+ },
+ {
+  "strategy": "uncertainty",
+  "round": 5,
+  "labels": 24,
+  "mean_iou": 0.7814,
+  "seed": 2,
+  "pool": 54,
+  "test": 39
+ }
+]
