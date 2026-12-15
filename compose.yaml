@@ -1,0 +1,23 @@
+name: defect
+
+services:
+  app:
+    build: {context: ., dockerfile: docker/app.Dockerfile}
+    environment:
+      MODEL_PATH: /models/model.onnx
+      LABEL_STUDIO_URL: http://label-studio:8080
+      LABEL_STUDIO_TOKEN: ${LABEL_STUDIO_TOKEN:-local-only-ls-token-0123456789}
+    volumes: ["${MODEL_DIR:-./data/export-k10/weights/onnx}:/models:ro"]
+    ports: ["7860:7860"]
+
+  label-studio:
+    image: heartexlabs/label-studio:1.23.2
+    environment:
+      LABEL_STUDIO_USERNAME: reviewer@example.test
+      LABEL_STUDIO_PASSWORD: ${LABEL_STUDIO_PASSWORD:-local-only-password}
+      LABEL_STUDIO_USER_TOKEN: ${LABEL_STUDIO_TOKEN:-local-only-ls-token-0123456789}
+      LABEL_STUDIO_DISABLE_SIGNUP_WITHOUT_LINK: "true"
+    volumes: [ls:/label-studio/data]
+    ports: ["8081:8080"]
+
+volumes: {ls: {}}
