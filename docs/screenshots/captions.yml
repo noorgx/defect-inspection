@@ -1,0 +1,4 @@
+01-good-part-pass.png: "Good bottle: PASS, anomaly score 0.225, no defect area"
+02-contamination-review.png: "Contaminated bottle: REVIEW, score 0.592, defect outlined, sent to the review queue"
+03-label-studio-queue.png: "Label Studio queue: the part arrives with the model's score"
+04-label-studio-brush.png: "Reviewer paints the mask; exported masks feed the next training round"
